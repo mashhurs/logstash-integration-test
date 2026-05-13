@@ -1,0 +1,1 @@
+# Logstash Integration Test Plugin
