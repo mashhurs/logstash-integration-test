@@ -1,0 +1,68 @@
+:integration: test
+:plugin: test
+:type: filter
+
+///////////////////////////////////////////
+START - GENERATED VARIABLES, DO NOT EDIT!
+///////////////////////////////////////////
+:version: %VERSION%
+:release_date: %RELEASE_DATE%
+:changelog_url: %CHANGELOG_URL%
+:include_path: ../../../../logstash/docs/include
+///////////////////////////////////////////
+END - GENERATED VARIABLES, DO NOT EDIT!
+///////////////////////////////////////////
+
+[id="plugins-{type}s-{plugin}"]
+
+=== Test filter plugin
+
+include::{include_path}/plugin_header-integration.asciidoc[]
+
+==== Description
+
+A minimal filter plugin used exclusively for testing the plugin publisher,
+version update, and changelog workflows. It adds a configurable tag to every
+event that passes through the pipeline.
+
+This plugin is part of the
+{logstash-ref}/plugins-integrations-test.html[logstash-integration-test]
+bundle and is not intended for use in production pipelines.
+
+[id="plugins-{type}s-{plugin}-example"]
+==== Usage example
+
+[source,ruby]
+----
+filter {
+  test {
+    tag => "my_tag"
+  }
+}
+----
+
+[id="plugins-{type}s-{plugin}-options"]
+==== Test filter configuration options
+
+[cols="<,<,<",options="header",]
+|=======================================================================
+|Setting |Input type|Required
+| <<plugins-{type}s-{plugin}-tag>> |<<string,string>>|No
+|=======================================================================
+
+Also see <<plugins-{type}s-{plugin}-common-options>> for a list of options supported by all
+filter plugins.
+
+&nbsp;
+
+[id="plugins-{type}s-{plugin}-tag"]
+===== `tag`
+
+  * Value type is <<string,string>>
+  * Default value is `"test"`
+
+The tag string added to every event that passes through this filter.
+The value is appended to the event's `tags` field.
+
+[id="plugins-{type}s-{plugin}-common-options"]
+include::{include_path}/{type}.asciidoc[]

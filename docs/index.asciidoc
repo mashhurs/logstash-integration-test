@@ -1,0 +1,32 @@
+:plugin: test
+:type: integration
+
+///////////////////////////////////////////
+START - GENERATED VARIABLES, DO NOT EDIT!
+///////////////////////////////////////////
+:version: %VERSION%
+:release_date: %RELEASE_DATE%
+:changelog_url: %CHANGELOG_URL%
+:include_path: ../../../../logstash/docs/include
+///////////////////////////////////////////
+END - GENERATED VARIABLES, DO NOT EDIT!
+///////////////////////////////////////////
+
+[id="plugins-{type}s-{plugin}"]
+
+=== Test Integration Plugin
+
+include::{include_path}/plugin_header.asciidoc[]
+
+==== Description
+
+The Test Integration Plugin is a minimal integration plugin bundle used exclusively
+for testing the plugin publishing, version update, and changelog workflows in the
+https://github.com/logstash-plugins[logstash-plugins] organization.
+
+It is not intended for use in production pipelines.
+
+The bundle includes the following plugins:
+
+ - {logstash-ref}/plugins-filters-test.html[Test Filter Plugin]
+ - {logstash-ref}/plugins-outputs-test.html[Test Output Plugin]
